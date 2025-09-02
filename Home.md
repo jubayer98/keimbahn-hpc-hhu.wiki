@@ -6,7 +6,7 @@ This wiki serves as the central knowledge base for **Whole Exome Sequencing (WES
 
 ##  Quick Navigation
 
-- [WES QC/Bamstats Report Preparation](WES-QC-Bamstats-Report-Preparation-HPC-HHU)  
+- [WES QC/Bamstats Report Preparation](WES-QC-Bamstats-Report-Preparation)  
   Complete step-by-step guide—from BAM file validation and copying, to Qualimap execution, BAM fixing, and report collection.
 
 ---
