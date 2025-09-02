@@ -1,5 +1,3 @@
-# WES QC/Bamstats Report Preparation (HPC @ HHU)
-
 This guide documents the workflow for preparing **Whole Exome Sequencing (WES)** data and generating **QC/Bamstats reports** on the **HPC cluster of HHU**.
 
 The process involves:
