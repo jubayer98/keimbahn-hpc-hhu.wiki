@@ -1,6 +1,6 @@
-# Welcome to **Keimbahn HPC @ HHU**
+# Welcome to **Keimbahn HPC @ UKD**
 
-This wiki serves as the central knowledge base for **Whole Exome Sequencing (WES) QC/Bamstats workflows** and associated HPC usage at the **Heinrich Heine University Düsseldorf (HHU)**. Whether you're running QC pipelines, troubleshooting BAM files, or just getting started with HPC practices, you've come to the right place.
+This wiki serves as the central knowledge base for **Whole Exome Sequencing (WES) QC/Bamstats workflows** and associated HPC usage at the **Universitätsklinikum Düsseldorf (UKD)**. Whether you're running QC pipelines, troubleshooting BAM files, or just getting started with HPC practices, you've come to the right place.
 
 ---
 
@@ -54,4 +54,4 @@ This is a living resource — your feedback matters:
 
 ---
 
-Thank you for checking out the **Keimbahn HPC Wiki**. Let’s make WES QC reporting more efficient—and more human—for everyone at HHU!
+Thank you for checking out the **Keimbahn UKD Wiki**. Let’s make WES QC reporting more efficient—and more human—for everyone at HHU!
